@@ -63,19 +63,42 @@ button:hover {
 #weather-card {
     max-width: 400px;
     margin: 0 auto;
-    padding: 25px;
+    padding: 30px;
     background-color: #ffffff;
-    border-radius: 12px;
+    border-radius: 16px;
     text-align: center;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 6px 18px rgba(56, 71, 85, 0.15);
 }
 
 #weather-card h2 {
     font-size: 24px;
     margin-bottom: 12px;
+    color: #384755;
 }
 
-#weather-card p {
-    font-size: 16px;
+/* Weather information styles */
+
+.weather-description {
+    font-size: 18px;
     color: #353535;
+    margin-bottom: 10px;
+}
+
+.temperature {
+    font-size: 52px;
+    font-weight: bold;
+    color: #384755;
+    margin: 20px 0;
+}
+
+.weather-details {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #d5e1ee;
+}
+
+.weather-details p {
+    font-size: 15px;
+    color: #353535;
+    margin: 12px 0;
 }

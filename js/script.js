@@ -23,11 +23,13 @@ searchForm.addEventListener("submit", function(event) {
         return getWeather(cityData.latitude, cityData.longitude).then(weather => {
             weatherCard.innerHTML = `
                 <h2>${cityData.name}, ${cityData.country}</h2>
-                <p>${getWeatherDescription(weather.weather_code)}</p>
-                <p>${weather.temperature_2m} °C</p>
-                <p>Feels like: ${weather.apparent_temperature} °C</p>
-                <p>Humidity: ${weather.relative_humidity_2m}%</p>
-                <p>Wind speed: ${weather.wind_speed_10m} km/h</p>
+                <p class="weather-description">${getWeatherDescription(weather.weather_code)}</p>
+                <p class="temperature">${weather.temperature_2m} °C</p>
+                <div class="weather-details">
+                    <p>Feels like: ${weather.apparent_temperature} °C</p>
+                    <p>Humidity: ${weather.relative_humidity_2m}%</p>
+                    <p>Wind speed: ${weather.wind_speed_10m} km/h</p>
+                </div>
             `;
         });
     }).catch(error => {
