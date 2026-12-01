@@ -16,8 +16,8 @@ The application uses the Open-Meteo Geocoding API to find city coordinates and t
 
 ## Web links
 
-- **[Published application](https://alluxman.github.io/Job-search-tracker/)**
-- **[GitHub repository](https://github.com/alluxman/Job-search-tracker.git)**
+- **[Published application](https://alluxman.github.io/Weather-forecast-app/)**
+- **[GitHub repository](https://github.com/alluxman/Weather-forecast-app)**
 
 ## Features
 
